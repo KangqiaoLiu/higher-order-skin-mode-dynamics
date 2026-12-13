@@ -1,0 +1,11 @@
+{
+  "lyapunov_vs_frequency_time": 1.6653345369377348e-15,
+  "full_2D_absolute_difference": 3.175237850427948e-14,
+  "full_2D_lyapunov_relative_residual": 1.1130236299454607e-13,
+  "finite_minus_half_peak_time": 0.0001024444400172797,
+  "finite_minus_half_peak_logdensity": 4.405364961712621e-13,
+  "finite_minus_half_log_terminal_count": 6.59845511563617e-11,
+  "finite_systems": 36,
+  "full_2D_lyapunov": 8,
+  "finite_lyapunov": 24
+}

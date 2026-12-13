@@ -1,0 +1,465 @@
+{
+  "environment": {
+    "python": "3.12.7",
+    "numpy": "2.4.4",
+    "scipy": "1.17.1"
+  },
+  "runs": [
+    {
+      "N": 2,
+      "orbitals": 6,
+      "common_onsite_population_loss": 0.0,
+      "gamma_A": 0.0,
+      "full_operator_dimension": 4096,
+      "charge_blocks": [
+        {
+          "charge_difference": -6,
+          "dimension": 1,
+          "max_matched_eigenvalue_error": 2.220446049250313e-16
+        },
+        {
+          "charge_difference": -5,
+          "dimension": 12,
+          "max_matched_eigenvalue_error": 2.673771110915334e-15
+        },
+        {
+          "charge_difference": -4,
+          "dimension": 66,
+          "max_matched_eigenvalue_error": 1.4956315403090868e-14
+        },
+        {
+          "charge_difference": -3,
+          "dimension": 220,
+          "max_matched_eigenvalue_error": 4.222352005457961e-14
+        },
+        {
+          "charge_difference": -2,
+          "dimension": 495,
+          "max_matched_eigenvalue_error": 6.848195442259891e-14
+        },
+        {
+          "charge_difference": -1,
+          "dimension": 792,
+          "max_matched_eigenvalue_error": 7.209169757206672e-14
+        },
+        {
+          "charge_difference": 0,
+          "dimension": 924,
+          "max_matched_eigenvalue_error": 7.857524532904001e-14
+        },
+        {
+          "charge_difference": 1,
+          "dimension": 792,
+          "max_matched_eigenvalue_error": 7.542852287881715e-14
+        },
+        {
+          "charge_difference": 2,
+          "dimension": 495,
+          "max_matched_eigenvalue_error": 5.721861560622997e-14
+        },
+        {
+          "charge_difference": 3,
+          "dimension": 220,
+          "max_matched_eigenvalue_error": 3.0655024928134215e-14
+        },
+        {
+          "charge_difference": 4,
+          "dimension": 66,
+          "max_matched_eigenvalue_error": 2.4388544904045485e-14
+        },
+        {
+          "charge_difference": 5,
+          "dimension": 12,
+          "max_matched_eigenvalue_error": 3.1401849173675502e-15
+        },
+        {
+          "charge_difference": 6,
+          "dimension": 1,
+          "max_matched_eigenvalue_error": 2.220446049250313e-16
+        }
+      ],
+      "max_eigenvalue_error": 7.857524532904001e-14,
+      "recycling_similarity": {
+        "commutator_generates_recycling": 2.220446049250313e-16,
+        "commuting_recycling": 0.0,
+        "full_intertwining_error": 4.440892098500626e-16,
+        "monomial_counts_by_k": [
+          1,
+          36,
+          225,
+          400,
+          225,
+          36,
+          1
+        ],
+        "total_normal_ordered_monomials_checked": 924,
+        "all_monomials_selection_max_error": 0.0
+      },
+      "density_matrices": [
+        {
+          "initial": "filled",
+          "t": 0.7,
+          "n_corner": 0.8580077602602586,
+          "mean_number": 4.296998609827335,
+          "vacuum_probability": 7.283417307867092e-05,
+          "max_covariance_error": 3.3306690738754696e-16,
+          "trace_error": 0.0
+        },
+        {
+          "initial": "filled",
+          "t": 4.0,
+          "n_corner": 0.5188054320272737,
+          "mean_number": 1.4588585910207281,
+          "vacuum_probability": 0.09429826587111612,
+          "max_covariance_error": 2.498001805406602e-16,
+          "trace_error": 2.220446049250313e-16
+        },
+        {
+          "initial": "filled",
+          "t": 8.0,
+          "n_corner": 0.3545048141822635,
+          "mean_number": 0.8404988491946692,
+          "vacuum_probability": 0.30285279994159875,
+          "max_covariance_error": 2.7755575615628914e-16,
+          "trace_error": 1.2212453270876722e-15
+        },
+        {
+          "initial": "corner_particle",
+          "t": 0.7,
+          "n_corner": 0.6253613541353252,
+          "mean_number": 0.8570237982249785,
+          "vacuum_probability": 0.14297620177502135,
+          "max_covariance_error": 1.6653345369377348e-16,
+          "trace_error": 1.1102230246251565e-16
+        },
+        {
+          "initial": "corner_particle",
+          "t": 4.0,
+          "n_corner": 0.3501857466284035,
+          "mean_number": 0.5002177759956793,
+          "vacuum_probability": 0.49978222400432076,
+          "max_covariance_error": 2.220446049250313e-16,
+          "trace_error": 1.1102230246251565e-16
+        },
+        {
+          "initial": "corner_particle",
+          "t": 8.0,
+          "n_corner": 0.24793840488415278,
+          "mean_number": 0.30969781455546197,
+          "vacuum_probability": 0.6903021854445366,
+          "max_covariance_error": 1.3877787807814457e-16,
+          "trace_error": 1.5543122344752192e-15
+        },
+        {
+          "initial": "even_cat",
+          "t": 0.7,
+          "n_corner": 0.42900388013012913,
+          "mean_number": 2.1484993049136665,
+          "vacuum_probability": 0.5000364170865393,
+          "max_covariance_error": 1.6653345369377348e-16,
+          "trace_error": 0.0
+        },
+        {
+          "initial": "even_cat",
+          "t": 4.0,
+          "n_corner": 0.25940271601363696,
+          "mean_number": 0.7294292955103642,
+          "vacuum_probability": 0.5471491329355574,
+          "max_covariance_error": 2.220446049250313e-16,
+          "trace_error": 6.661338147750939e-16
+        },
+        {
+          "initial": "even_cat",
+          "t": 8.0,
+          "n_corner": 0.17725240709113183,
+          "mean_number": 0.4202494245973347,
+          "vacuum_probability": 0.6514263999707987,
+          "max_covariance_error": 2.220446049250313e-16,
+          "trace_error": 1.1102230246251565e-15
+        }
+      ],
+      "max_covariance_error": 3.3306690738754696e-16,
+      "regional_bernoulli": {
+        "max_abs_probability_error": 8.881784197001252e-16,
+        "times": [
+          {
+            "t": 0.4,
+            "exact_pmf": [
+              0.9990129822802742,
+              0.0009866990685786293,
+              3.1861773282240775e-07,
+              3.3414270961598535e-11
+            ],
+            "bernoulli_pmf": [
+              0.9990129822802742,
+              0.0009866990685786293,
+              3.18617732822408e-07,
+              3.3414270961598535e-11
+            ],
+            "max_abs_probability_error": 2.6469779601696886e-22
+          },
+          {
+            "t": 4.0,
+            "exact_pmf": [
+              0.9717177156262297,
+              0.028180085903716783,
+              0.00010210128324164263,
+              9.718681276529494e-08
+            ],
+            "bernoulli_pmf": [
+              0.9717177156262288,
+              0.02818008590371675,
+              0.00010210128324164259,
+              9.718681276529498e-08
+            ],
+            "max_abs_probability_error": 8.881784197001252e-16
+          },
+          {
+            "t": 13.0,
+            "exact_pmf": [
+              0.9137870255697851,
+              0.08620853625486458,
+              4.438119281311338e-06,
+              5.6068783049642813e-11
+            ],
+            "bernoulli_pmf": [
+              0.9137870255697854,
+              0.08620853625486459,
+              4.438119281311329e-06,
+              5.6068783049642445e-11
+            ],
+            "max_abs_probability_error": 3.3306690738754696e-16
+          }
+        ]
+      }
+    },
+    {
+      "N": 2,
+      "orbitals": 6,
+      "common_onsite_population_loss": 1.0,
+      "gamma_A": 0.5,
+      "full_operator_dimension": 4096,
+      "charge_blocks": [
+        {
+          "charge_difference": -6,
+          "dimension": 1,
+          "max_matched_eigenvalue_error": 0.0
+        },
+        {
+          "charge_difference": -5,
+          "dimension": 12,
+          "max_matched_eigenvalue_error": 3.580361673049448e-15
+        },
+        {
+          "charge_difference": -4,
+          "dimension": 66,
+          "max_matched_eigenvalue_error": 3.142696061245355e-14
+        },
+        {
+          "charge_difference": -3,
+          "dimension": 220,
+          "max_matched_eigenvalue_error": 5.988456959129555e-14
+        },
+        {
+          "charge_difference": -2,
+          "dimension": 495,
+          "max_matched_eigenvalue_error": 8.530675149520015e-14
+        },
+        {
+          "charge_difference": -1,
+          "dimension": 792,
+          "max_matched_eigenvalue_error": 1.1821410095772538e-13
+        },
+        {
+          "charge_difference": 0,
+          "dimension": 924,
+          "max_matched_eigenvalue_error": 1.3407081929475174e-13
+        },
+        {
+          "charge_difference": 1,
+          "dimension": 792,
+          "max_matched_eigenvalue_error": 1.692766478911017e-13
+        },
+        {
+          "charge_difference": 2,
+          "dimension": 495,
+          "max_matched_eigenvalue_error": 9.468581830367629e-14
+        },
+        {
+          "charge_difference": 3,
+          "dimension": 220,
+          "max_matched_eigenvalue_error": 9.137884154312972e-14
+        },
+        {
+          "charge_difference": 4,
+          "dimension": 66,
+          "max_matched_eigenvalue_error": 2.4949159465319763e-14
+        },
+        {
+          "charge_difference": 5,
+          "dimension": 12,
+          "max_matched_eigenvalue_error": 3.580361673049448e-15
+        },
+        {
+          "charge_difference": 6,
+          "dimension": 1,
+          "max_matched_eigenvalue_error": 0.0
+        }
+      ],
+      "max_eigenvalue_error": 1.692766478911017e-13,
+      "recycling_similarity": {
+        "commutator_generates_recycling": 0.0,
+        "commuting_recycling": 0.0,
+        "full_intertwining_error": 3.469446951953614e-18,
+        "monomial_counts_by_k": [
+          1,
+          36,
+          225,
+          400,
+          225,
+          36,
+          1
+        ],
+        "total_normal_ordered_monomials_checked": 924,
+        "all_monomials_selection_max_error": 0.0
+      },
+      "density_matrices": [
+        {
+          "initial": "filled",
+          "t": 0.7,
+          "n_corner": 0.42607404428422724,
+          "mean_number": 2.133826360052371,
+          "vacuum_probability": 0.06675138101982732,
+          "max_covariance_error": 2.220446049250313e-16,
+          "trace_error": 2.220446049250313e-16
+        },
+        {
+          "initial": "filled",
+          "t": 4.0,
+          "n_corner": 0.00950225294652527,
+          "mean_number": 0.0267199271428632,
+          "vacuum_probability": 0.973495364999242,
+          "max_covariance_error": 2.949029909160572e-17,
+          "trace_error": 0.0
+        },
+        {
+          "initial": "filled",
+          "t": 8.0,
+          "n_corner": 0.00011892311656967389,
+          "mean_number": 0.00028195595269988103,
+          "vacuum_probability": 0.9997180603585797,
+          "max_covariance_error": 5.827586677109586e-19,
+          "trace_error": 4.440892098500626e-16
+        },
+        {
+          "initial": "corner_particle",
+          "t": 0.7,
+          "n_corner": 0.31054525802269767,
+          "mean_number": 0.4255854231980185,
+          "vacuum_probability": 0.5744145768019813,
+          "max_covariance_error": 5.551115123125783e-17,
+          "trace_error": 3.3306690738754696e-16
+        },
+        {
+          "initial": "corner_particle",
+          "t": 4.0,
+          "n_corner": 0.0064138756792276016,
+          "mean_number": 0.009161808150862585,
+          "vacuum_probability": 0.9908381918491375,
+          "max_covariance_error": 2.0816681711721685e-17,
+          "trace_error": 0.0
+        },
+        {
+          "initial": "corner_particle",
+          "t": 8.0,
+          "n_corner": 8.317406886039498e-05,
+          "mean_number": 0.00010389204272644018,
+          "vacuum_probability": 0.9998961079572724,
+          "max_covariance_error": 4.472333961502706e-19,
+          "trace_error": 1.2212453270876722e-15
+        },
+        {
+          "initial": "even_cat",
+          "t": 0.7,
+          "n_corner": 0.21303702214211356,
+          "mean_number": 1.0669131800261853,
+          "vacuum_probability": 0.5333756905099136,
+          "max_covariance_error": 1.3877787807814457e-16,
+          "trace_error": 3.3306690738754696e-16
+        },
+        {
+          "initial": "even_cat",
+          "t": 4.0,
+          "n_corner": 0.004751126473262639,
+          "mean_number": 0.01335996357143161,
+          "vacuum_probability": 0.9867476824996219,
+          "max_covariance_error": 1.0408340855860843e-17,
+          "trace_error": 8.881784197001252e-16
+        },
+        {
+          "initial": "even_cat",
+          "t": 8.0,
+          "n_corner": 5.946155828483699e-05,
+          "mean_number": 0.00014097797634994062,
+          "vacuum_probability": 0.9998590301792905,
+          "max_covariance_error": 2.168404344971009e-19,
+          "trace_error": 4.440892098500626e-16
+        }
+      ],
+      "max_covariance_error": 2.220446049250313e-16,
+      "regional_bernoulli": {
+        "max_abs_probability_error": 1.9984014443252818e-15,
+        "times": [
+          {
+            "t": 0.4,
+            "exact_pmf": [
+              0.9993383118151791,
+              0.0006615449957312624,
+              1.431790252827173e-07,
+              1.0064185008899451e-11
+            ],
+            "bernoulli_pmf": [
+              0.9993383118151793,
+              0.0006615449957312625,
+              1.431790252827174e-07,
+              1.006418500889946e-11
+            ],
+            "max_abs_probability_error": 2.220446049250313e-16
+          },
+          {
+            "t": 4.0,
+            "exact_pmf": [
+              0.9994801526305239,
+              0.0005198130216961178,
+              3.434718101003654e-08,
+              5.971364155731214e-13
+            ],
+            "bernoulli_pmf": [
+              0.9994801526305258,
+              0.0005198130216961185,
+              3.434718101003658e-08,
+              5.97136415573121e-13
+            ],
+            "max_abs_probability_error": 1.887379141862766e-15
+          },
+          {
+            "t": 13.0,
+            "exact_pmf": [
+              0.9999998051202487,
+              1.9487975318755944e-07,
+              2.2675605904654484e-17,
+              6.474948757654643e-28
+            ],
+            "bernoulli_pmf": [
+              0.9999998051202467,
+              1.948797531875599e-07,
+              2.2675605904653898e-17,
+              6.474948757654323e-28
+            ],
+            "max_abs_probability_error": 1.9984014443252818e-15
+          }
+        ]
+      }
+    }
+  ]
+}

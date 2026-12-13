@@ -1,0 +1,26 @@
+{
+  "full_generator_density": {
+    "count": 18,
+    "max_abs": 1.4988010832439613e-15
+  },
+  "local_uniform": {
+    "count": 6,
+    "max_abs": 1.3600232051658168e-15
+  },
+  "critical_block": {
+    "count": 6,
+    "max_abs": 4.440892098500626e-15
+  },
+  "column_determinant": {
+    "count": 18,
+    "max_abs": 1.3322676295501878e-15
+  },
+  "finite_tilt_vs_physical": {
+    "count": 18,
+    "max_abs": 1.7763568394002505e-15
+  },
+  "halfline_vs_finite": {
+    "count": 6,
+    "max_abs": 1.9539925233402755e-14
+  }
+}
