@@ -1,7 +1,5 @@
 # Local survival and remote particle collection in an open quantum lattice with higher-order skin modes
 
-Kangqiao Liu
-
 Code and data accompanying the manuscript.
 
 ## Installation
